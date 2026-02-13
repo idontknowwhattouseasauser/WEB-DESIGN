@@ -1,0 +1,29 @@
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.box1{
+    background: pink;
+    color: darkred;
+    text-align: center;
+}
+
+.box2{
+    background: palegoldenrod;
+    color: darkgoldenrod;
+    text-align: center;
+}
+
+.box3{
+    background: palegreen;
+    color: darkgreen;
+    text-align: center;
+}
+
+.box4{
+    background: paleturquoise;
+    color: darkturquoise;
+    text-align: center;
+}
