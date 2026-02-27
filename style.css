@@ -27,3 +27,37 @@
     color: darkturquoise;
     text-align: center;
 }
+
+@media(max-width: 600px) {
+    .box2{
+        background: goldenrod;
+    }
+    .box3{
+        background: green;
+    }
+}
+
+@media(orientation: portrait) {
+    .box1{
+        background: red;
+    }
+    .box4{
+        background: turquoise;
+    }
+}
+
+@media(max-device-width: 300px) {
+    .box1{
+        background: red;
+    }
+    .box4{
+        background: turquoise;
+    }
+}
+
+/**
+orientation: landscape, portrait
+max-device-width: (number)
+aspect-ratio: (width:height ratio of screen or image)
+min-resolution:300dpi
+**/
